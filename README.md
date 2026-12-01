@@ -22,4 +22,10 @@ Created as a first-year B.Tech CSE project.
 ## Future Improvements
 - Add more career paths.
 - Improve personalized career recommendations.
-- Include additional learning resources.
+- Include additional learning resources
+- ## Website Preview
+
+![AI Career Navigator](Screenshot%202026-12-01%20210916.png)
+
+
+
