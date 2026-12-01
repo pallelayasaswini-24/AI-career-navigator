@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Career Navigator — Smart Career Path &amp; Roadmap Finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative background blobs -->
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="top">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="AI Career Navigator Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-text">AI Career <span>Navigator</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 6h16M4 12h16M4 18h16" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#assessment" class="nav-link">Assessment</a>
+        <a href="#resultsSection" class="nav-link" id="navResultsLink">My Results</a>
+        <button type="button" class="btn btn-primary btn-sm" id="navStartBtn">
+          Get Started
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Home Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content fade-in-up">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Free Student Career Intelligence &bull; No Sign-Up Required
+          </div>
+          <h1 class="hero-title">
+            Discover Your Ideal Tech Career &amp;
+            <span class="gradient-text">Personal Roadmap</span>
+          </h1>
+          <p class="hero-subtitle">
+            Tell us about your education, current skills, and interests. Our smart matching
+            engine recommends top career paths, highlights your skill gaps, and builds a
+            step-by-step learning plan made just for you.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="heroStartBtn">
+              <span>Start Career Assessment</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <button type="button" class="btn btn-outline btn-lg" id="heroLearnBtn">
+              How It Works
+            </button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>10+</strong>
+              <span>Career Paths</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>Instant</strong>
+              <span>Skill Gap Check</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <strong>4-Phase</strong>
+              <span>Learning Roadmap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Preview Card -->
+        <div class="hero-visual fade-in-up delay-1" aria-hidden="true">
+          <div class="preview-card">
+            <div class="preview-header">
+              <div class="preview-avatar">AI</div>
+              <div>
+                <p class="preview-label">Top Career Match</p>
+                <h3>Machine Learning Engineer</h3>
+              </div>
+              <span class="match-pill">92% Match</span>
+            </div>
+
+            <div class="preview-meter">
+              <div class="preview-meter-top">
+                <span>Skill Readiness</span>
+                <span>4 / 6 Core Skills</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width: 67%;"></div>
+              </div>
+            </div>
+
+            <div class="preview-skills">
+              <span class="mini-chip have">&#10003; Python</span>
+              <span class="mini-chip have">&#10003; Statistics</span>
+              <span class="mini-chip gap">+ Deep Learning</span>
+              <span class="mini-chip gap">+ Model Deployment</span>
+            </div>
+
+            <div class="preview-roadmap">
+              <div class="roadmap-mini-step active">
+                <span class="step-dot"></span>
+                <span>Phase 1: Python &amp; Math Foundations</span>
+              </div>
+              <div class="roadmap-mini-step">
+                <span class="step-dot"></span>
+                <span>Phase 2: Build 2 Real ML Projects</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge floating-top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>Personalized Skill Gaps</span>
+          </div>
+
+          <div class="floating-badge floating-bottom">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span>100% Free &amp; Instant</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Simple 3-Step Process</span>
+          <h2>How AI Career Navigator Works</h2>
+          <p>Designed for students and beginners to go from uncertainty to a clear action plan in under 2 minutes.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>1. Share Your Profile</h3>
+            <p>Register your student details, choose your education level, and pick the skills and interests that excite you.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-indigo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>2. Smart Career Matching</h3>
+            <p>Our weighted algorithm evaluates your skill overlap and interest alignment against 10 modern career tracks.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-purple">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>3. Skill Gap &amp; Roadmap</h3>
+            <p>See which skills you already have, which skills to learn next, and follow a personalized 4-phase learning roadmap.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Registration & Assessment Form -->
+    <section id="assessment" class="assessment-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career Assessment</span>
+          <h2>Tell Us About Yourself</h2>
+          <p>Complete the form below and click <strong>Discover My Career</strong> to get personalized recommendations.</p>
+        </div>
+
+        <form id="careerForm" class="assessment-form" novalidate>
+          <!-- Part 1: Student Registration -->
+          <div class="form-card">
+            <div class="form-card-header">
+              <span class="step-badge">1</span>
+              <div>
+                <h3>Student Registration</h3>
+                <p>Basic details so we can personalize your career report.</p>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="studentName">Full Name <span class="required">*</span></label>
+                <input
+                  type="text"
+                  id="studentName"
+                  name="studentName"
+                  placeholder="e.g., Alex Johnson"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="studentEmail">Email Address <span class="required">*</span></label>
+                <input
+                  type="email"
+                  id="studentEmail"
+                  name="studentEmail"
+                  placeholder="e.g., alex@university.edu"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="educationLevel">Education Level <span class="required">*</span></label>
+                <select id="educationLevel" name="educationLevel" required>
+                  <option value="">-- Select your education level --</option>
+                  <option value="High School">High School Student</option>
+                  <option value="Undergraduate">Undergraduate / Bachelor's Degree</option>
+                  <option value="Graduate">Graduate / Master's or PhD</option>
+                  <option value="Bootcamp">Diploma / Coding Bootcamp</option>
+                  <option value="Self-Taught">Self-Taught / Career Switcher</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="fieldOfStudy">Field of Study / Major <span class="optional">(Optional)</span></label>
+                <input
+                  type="text"
+                  id="fieldOfStudy"
+                  name="fieldOfStudy"
+                  placeholder="e.g., Computer Science, Business, Arts"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Part 2: Skills Input -->
+          <div class="form-card">
+            <div class="form-card-header">
+              <span class="step-badge">2</span>
+              <div>
+                <h3>Your Current Skills <span class="required">*</span></h3>
+                <p>Select skills you already know (or add your own). Beginners can pick foundational skills like Communication or Problem Solving.</p>
+              </div>
+              <span class="counter-pill" id="selectedSkillsCount">0 selected</span>
+            </div>
+
+            <!-- Skill Chips Container (populated by script.js) -->
+            <div class="chips-container" id="skillsContainer" role="group" aria-label="Select your current skills"></div>
+
+            <!-- Custom Skill Input -->
+            <div class="custom-input-row">
+              <input
+                type="text"
+                id="customSkillInput"
+                placeholder="Add another skill (e.g., TypeScript, Blender, Excel)..."
+                aria-label="Add custom skill"
+              />
+              <button type="button" class="btn btn-secondary" id="addSkillBtn">
+                + Add Skill
+              </button>
+            </div>
+          </div>
+
+          <!-- Part 3: Interests Input -->
+          <div class="form-card">
+            <div class="form-card-header">
+              <span class="step-badge">3</span>
+              <div>
+                <h3>Your Interests &amp; Passions <span class="required">*</span></h3>
+                <p>Choose at least one area that excites you most.</p>
+              </div>
+              <span class="counter-pill" id="selectedInterestsCount">0 selected</span>
+            </div>
+
+            <!-- Interest Cards Container (populated by script.js) -->
+            <div class="interests-grid" id="interestsContainer" role="group" aria-label="Select your career interests"></div>
+
+            <div class="form-group goal-input-group">
+              <label for="careerGoal">What matters most to you in a career? <span class="optional">(Optional)</span></label>
+              <select id="careerGoal" name="careerGoal">
+                <option value="balanced">Balanced growth, learning &amp; stability</option>
+                <option value="innovation">Working on cutting-edge AI &amp; new tech</option>
+                <option value="creative">Creative design &amp; visual problem solving</option>
+                <option value="impact">High-impact leadership &amp; teamwork</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Validation Error Message -->
+          <div id="formError" class="form-error hidden" role="alert"></div>
+
+          <!-- Form Buttons -->
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-lg" id="discoverBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Discover My Career</span>
+            </button>
+
+            <button type="button" class="btn btn-secondary btn-lg" id="demoBtn">
+              Try Sample Profile
+            </button>
+
+            <button type="button" class="btn btn-outline btn-lg" id="resetBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Reset</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Results Section (Hidden until user submits) -->
+    <section id="resultsSection" class="results-section hidden" aria-live="polite">
+      <div class="container">
+        <!-- Results Header Banner -->
+        <div class="results-banner">
+          <div class="results-banner-info">
+            <span class="section-tag tag-light">Personalized Report Ready</span>
+            <h2 id="resultsGreeting">Your Career Navigation Results</h2>
+            <p id="resultsSubtitle">Based on your profile, here are your best-fit career paths.</p>
+            <div class="student-summary-pills" id="studentSummaryPills"></div>
+          </div>
+
+          <div class="results-banner-actions">
+            <button type="button" class="btn btn-light" id="printPlanBtn">
+              Print / Save PDF
+            </button>
+            <button type="button" class="btn btn-outline-light" id="resultsResetBtn">
+              Start Over (Reset)
+            </button>
+          </div>
+        </div>
+
+        <!-- 1. Career Recommendations -->
+        <div class="results-block">
+          <div class="block-heading">
+            <h3>Top Career Recommendations</h3>
+            <p>Click any career card below to inspect its <strong>Skill Gap Analysis</strong> and <strong>Learning Roadmap</strong>.</p>
+          </div>
+          <div class="recommendations-grid" id="recommendationsGrid"></div>
+        </div>
+
+        <!-- 2. Skill Gap Analysis -->
+        <div class="results-block">
+          <div class="analysis-card" id="skillGapContainer">
+            <div class="analysis-header">
+              <div>
+                <span class="section-tag">Skill Gap Analysis</span>
+                <h3 id="selectedCareerTitleGap">Skill Readiness Breakdown</h3>
+              </div>
+              <div class="readiness-badge" id="readinessBadge">0% Ready</div>
+            </div>
+
+            <div class="readiness-bar-wrapper">
+              <div class="readiness-bar-labels">
+                <span id="readinessSummaryText">Analyzing your skills...</span>
+                <span id="readinessFraction">0 / 0 Skills</span>
+              </div>
+              <div class="progress-track progress-track-lg">
+                <div class="progress-fill" id="readinessProgressFill" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="skill-gap-columns">
+              <div class="gap-box gap-box-have">
+                <h4>
+                  <span class="dot-indicator dot-green"></span>
+                  Skills You Already Have
+                </h4>
+                <div class="gap-pills" id="matchedSkillsList"></div>
+              </div>
+
+              <div class="gap-box gap-box-missing">
+                <h4>
+                  <span class="dot-indicator dot-purple"></span>
+                  Skills to Learn (Skill Gap)
+                </h4>
+                <div class="gap-pills" id="missingSkillsList"></div>
+              </div>
+            </div>
+
+            <div class="education-tip" id="educationTipBox"></div>
+          </div>
+        </div>
+
+        <!-- 3. Personalized Learning Roadmap -->
+        <div class="results-block">
+          <div class="roadmap-wrapper">
+            <div class="roadmap-header">
+              <div>
+                <span class="section-tag">Action Plan</span>
+                <h3 id="roadmapTitle">Personalized Learning Roadmap</h3>
+                <p id="roadmapSubtitle">Check off milestones as you progress through each phase.</p>
+              </div>
+              <div class="roadmap-progress-pill" id="roadmapProgressPill">0 / 4 Phases Done</div>
+            </div>
+
+            <div class="roadmap-timeline" id="roadmapContainer"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <strong>AI Career Navigator</strong>
+        <p>Empowering students to bridge skills and build meaningful tech careers.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#assessment">Career Assessment</a>
+      </div>
+      <p class="footer-note">Built with HTML, CSS &amp; JavaScript &bull; 100% Free Client-Side Matching</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
